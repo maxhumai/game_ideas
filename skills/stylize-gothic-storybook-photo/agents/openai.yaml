@@ -1,0 +1,4 @@
+interface:
+  display_name: "Gothic Storybook Photo"
+  short_description: "Restyle photos with dark hand-inked fantasy"
+  default_prompt: "Use $stylize-gothic-storybook-photo to turn this photo into a moody hand-inked gothic storybook portrait."
