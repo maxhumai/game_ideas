@@ -1,4 +1,4 @@
-# game_ideas
+# change your photo style to be dark
 help with game ideas for devs.
 
 ## Skills
